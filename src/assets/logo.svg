@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="256px" height="256px" viewBox="0 0 256 256" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xml:space="preserve" xmlns:serif="http://www.serif.com/" style="fill-rule:evenodd;clip-rule:evenodd;stroke-linejoin:round;stroke-miterlimit:2;">
+    
+    <defs>
+        <linearGradient id="farmaciaGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" style="stop-color:#42b883;stop-opacity:1" />
+            <stop offset="100%" style="stop-color:#33a06f;stop-opacity:1" />
+        </linearGradient>
+    </defs>
+
+    <path d="M128,0C57.307,0 0,57.307 0,128C0,183.383 35.132,230.57 84.444,248.56C107.197,256.848 128,256 128,256C128,256 148.803,256.848 171.556,248.56C220.868,230.57 256,183.383 256,128C256,57.307 198.693,0 128,0Z" fill="url(#farmaciaGradient)"/>
+
+    <g transform="matrix(1,0,0,1,-12,-12)">
+        
+        <rect x="70" y="118" width="140" height="48" rx="24" fill="white" opacity="0.9"/>
+        
+        <path d="M140,70L140,214M68,142L212,142" stroke="white" stroke-width="26" stroke-linecap="round"/>
+        
+    </g>
+</svg>
